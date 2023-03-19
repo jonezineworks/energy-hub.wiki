@@ -14,7 +14,7 @@ For a simple setup (and cheap) i recommend the following hardware:
 * Sonoff Basic
 
 Install tasmotta firmware on Sonoff Basic
-
+https://tasmota.github.io/docs/Getting-Started/
 
 We also need to make some modifications to be able to send PZEM004 data to SonoffBasic's ESP.
-
+https://tasmota.github.io/docs/PZEM-0XX/
