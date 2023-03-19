@@ -1,0 +1,20 @@
+# Welcome to the energy-hub wiki!
+The Energy Hub is a simple solution for home to check energy consumption.
+
+This project aims to have the following features:
+* Manage Devices that can send measurements of energy.
+* Display relevant information on engergy consumption in realtime.
+* Persist mesurements to work on that data.
+
+## Hardware Setup
+
+### Pzem004 and Sonoff Basic
+For a simple setup (and cheap) i recommend the following hardware:
+* Pzem004 [pzem004](https://pt.aliexpress.com/item/1005005011809371.html?spm=a2g0o.productlist.main.19.5418414eZh83tE&algo_pvid=8454c65c-03b6-4a26-8ade-455ebd2f6562&aem_p4p_detail=20230319070442432118256492480009205884&algo_exp_id=8454c65c-03b6-4a26-8ade-455ebd2f6562-9&pdp_ext_f=%7B"sku_id"%3A"12000031339112179"%7D&pdp_npi=3%40dis%21EUR%2119.58%2113.7%21%21%21%21%21%40211bea6216792346820083396d06fe%2112000031339112179%21sea%21PT%210&curPageLogUid=OIN8Ay9Odad3&ad_pvid=20230319070442432118256492480009205884_10&ad_pvid=20230319070442432118256492480009205884_10)
+* Sonoff Basic
+
+Install tasmotta firmware on Sonoff Basic
+
+
+We also need to make some modifications to be able to send PZEM004 data to SonoffBasic's ESP.
+
